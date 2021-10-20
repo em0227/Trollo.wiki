@@ -2,9 +2,9 @@ Welcome to the Trollo! Manage your tasks and collaborate with your team with cut
 
 ## Trollo Design Doc
 
-[MVP List]()
+[MVP List](https://github.com/em0227/Trollos.wiki.git)
 
-Schema
+[DB Schema]()
 
 Backend Routes
 
