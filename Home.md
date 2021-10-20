@@ -8,6 +8,6 @@ Welcome to the Trollo! Manage your tasks and collaborate with your team with cut
 
 [Backend Routes](https://github.com/em0227/Trollos.wiki.git)
 
-Sample State
+[Sample State]()
 
-Frontend Routes and Components
+[Frontend Routes and Components](https://github.com/em0227/Trollos.wiki.git)
