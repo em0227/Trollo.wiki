@@ -14,6 +14,10 @@
 
 ## Bonus
 
-### 
+### Search
 
 ### Data Analytic DashBoard (on finish rate, etc.)
+
+### Oauth
+
+### Auto welcome email and password reset email
