@@ -6,7 +6,7 @@ Welcome to the Trollo! Manage your tasks and collaborate with your team with cut
 
 [DB Schema](https://github.com/em0227/Trollos.wiki.git)
 
-Backend Routes
+[Backend Routes](https://github.com/em0227/Trollos.wiki.git)
 
 Sample State
 
