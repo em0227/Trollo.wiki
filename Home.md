@@ -6,8 +6,8 @@ Welcome to the Trollo! Manage your tasks and collaborate with your team with cut
 
 [DB Schema](https://github.com/em0227/Trollos/wiki/db-schema)
 
-[Backend Routes](https://github.com/em0227/Trollos.wiki.git)
+[Backend Routes](https://github.com/em0227/Trollos/wiki/backend-routes)
 
-[Sample State]()
+[Sample State](https://github.com/em0227/Trollos/wiki/sample-state)
 
-[Frontend Routes and Components](https://github.com/em0227/Trollos.wiki.git)
+[Frontend Routes and Components](https://github.com/em0227/Trollos/wiki/frontend-routes-and-components)
