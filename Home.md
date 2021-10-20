@@ -3,7 +3,11 @@ Welcome to the Trollo! Manage your tasks and collaborate with your team with cut
 ## Trollo Design Doc
 
 [MVP List]()
+
 Schema
+
 Backend Routes
+
 Sample State
+
 Frontend Routes
