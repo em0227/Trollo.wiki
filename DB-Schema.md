@@ -57,6 +57,41 @@
 - `list_id` reference lists
 - index on `author_id` & `title` & `list_id`
 
+
+## shares
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| card_id      | integer   | not null, indexed, foreign key, unique |
+| co_worker_id | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+- `card id` reference cards
+- `co_worker_id` reference users
+- index on `[:card_id, :co_worker_id], unique: true`
+- index on `co_worker_id`, `unique: true`
+
+## comments
+
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `body`           | text      | not null, limit: 280           |
+| `author_id`      | integer   | not null, indexed, foreign key |
+| `parent_card_id` | integer   | indexed, foreign key           |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
+
+- index on `author_id`
+- index on `parent_post_id`
+- `author_id` references users
+- `parent_card_id` references cards
+
+
+# Bonus
+
 ## tags
 
 | column name | data type | details                   |
@@ -101,23 +136,3 @@
 - `starable_id` references the particular card's id or board's id
 - starable_type values will be "Cards" or "Boards" // This is a polymorphic association, as both cards and boards can be starred!
 
-
-## shares
-
-
-
-## comments
-
-| column name    | data type | details                        |
-|----------------|-----------|--------------------------------|
-| `id`             | integer   | not null, primary key          |
-| `body`           | text      | not null, limit: 280           |
-| `author_id`      | integer   | not null, indexed, foreign key |
-| `parent_card_id` | integer   | indexed, foreign key           |
-| `created_at`     | datetime  | not null                       |
-| `updated_at`     | datetime  | not null                       |
-
-- index on `author_id`
-- index on `parent_post_id`
-- `author_id` references users
-- `parent_card_id` references cards
