@@ -31,29 +31,29 @@ note: below features are logged-in users only
 
 ## Bonus
 
-### Tags
+### 1. Tags
 - Users can add tags to the cards
 
-### Stars
+### 2. Stars
 - Shared users can starred a card/list, and can access the starred ones through the navigation bar
 
-### Search
-- Users can search for cards with keywords/labels
+### 3. Search
+- Users can search for cards with keywords/tags
 
-### Eng/Chi version
+### 4. Eng/Chi version
 - Users can switch between two languages of Trolls
 
-### Auto welcome email and password reset email
+### 5. Auto welcome email and password reset email
 - With ActiveMailer
 
-### Data Analytic DashBoard (on finish rate, etc.)
+### 6. Data Analytic DashBoard (on finish rate, etc.)
 - Users can see analytics on
 1. how many cards is set as to-do
 2. how many cards is set as finished
 3. the above ratio
 4. how many cards/lists/boards is added in the recent week
-5. the average time to finish a card (maybe based on different labels/priorities)
+5. the average time to finish a card (maybe based on different tags/priorities)
 6. how many cards missed due-date among all finished ones
 
-### Oauth
+### 7. Oauth
 - Users can choose to log-in with their Google (or other) accounts
