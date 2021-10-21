@@ -31,16 +31,16 @@
 
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
-| id          | integer   | not null, primary key          |
-| title       | string    | not null                       |
-| board_id    | integer   | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `board_id`    | integer   | not null                       |
+| `author_id`   | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
-- author_id references users
-- board_id references boards
-- index on author_id & title
+- `author_id` references users
+- `board_id` references boards
+- index on `author_id` & `title`
 
 ## cards
 
