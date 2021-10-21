@@ -18,12 +18,10 @@ note: below features are logged-in users only
 - Users can create cards with different Trolls shape and color (can customized to have different meaning, such as priority, etc) and update or delete them
 - Users can create and delete lists
 - Users can drag and drop Troll cards between the lists
-- Users can add tags/labels to cards
 - Users can upload attachment on cards
 
 ### 5. Sharing Boards (1.5 days)
 - Users can share and invite team to edit the cards/lists
-- Shared users can starred a card/list, and can access the starred ones through the navigation bar
 
 ### 6. Comments and Due Dates (1.5 day)
 - Users can leave comments on a card, new unseen comments will show up as notifications in the navigation bar
@@ -33,11 +31,20 @@ note: below features are logged-in users only
 
 ## Bonus
 
+### Tags
+- Users can add tags to the cards
+
+### Stars
+- Shared users can starred a card/list, and can access the starred ones through the navigation bar
+
 ### Search
 - Users can search for cards with keywords/labels
 
 ### Eng/Chi version
 - Users can switch between two languages of Trolls
+
+### Auto welcome email and password reset email
+- With ActiveMailer
 
 ### Data Analytic DashBoard (on finish rate, etc.)
 - Users can see analytics on
@@ -50,6 +57,3 @@ note: below features are logged-in users only
 
 ### Oauth
 - Users can choose to log-in with their Google (or other) accounts
-
-### Auto welcome email and password reset email
-- With ActiveMailer
