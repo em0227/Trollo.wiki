@@ -2,6 +2,7 @@
 ```
 {
   entities: {
+
     users: {
       1: {
         id: 1,
@@ -14,33 +15,66 @@
         name: "Amy",
       },
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",       
+
+    boards: {
+      1: {
+        id: 2,
+        title: "sprint-10-18",
+        author_id: 1 
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 1,
+        title "done-sprint-10-1",
+        author_id: 1
       }
     },
-    likes: {
+
+    lists: {
         1: {
            id: 1, 
-           userId: 2,
-           chirpId: 1
+           title: "to-do",
+           board_id: 2,
+           author_id: 1
         }
-    }
-  },
-  ui: {
-    loading: true/false,
-    modal: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
-}
+    },
+
+    cards: {
+        1: {
+           id: 1, 
+           title: "set up Heroku",
+           description: "starting a new app, need to set up Heroku backend by 10/15",
+           list_id: 1,
+           author_id: 1
+        }
+    },
+
+    shares: {
+        1: {
+           id: 1, 
+           card_id: 1,
+           co_worker_id: 2
+        }
+    },
+
+    comments: {
+        1: {
+           id: 1, 
+           body: "finished early on 10/13",
+           author_id: 2,
+           parent_card_id: 1,
+        }
+    },
+
+    ui: {
+      loading: true/false,
+      modal: true/false
+    },
+
+    errors: {
+      login: ["Incorrect username/password combination"],
+      cardForm: ["Card title cannot be blank"],
+    },
+
+    session: { currentUserId: 25 }
+ }
 ```
