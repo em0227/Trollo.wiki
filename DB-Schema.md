@@ -47,7 +47,7 @@
 |:-----------:|:---------:|:------------------------------:|
 |      `id `    |  integer  |      not null, primary key     |
 |    `title `   |   string  |            not null            |
-| `description` |    text   |            not null            |
+| `description` |    text   |                        |
 |   `list_id`   |  integer  | not null, indexed, foreign key |
 |  `author_id`  |  integer  | not null, indexed, foreign key |
 |  `created_at` |  datetime |            not null            |
