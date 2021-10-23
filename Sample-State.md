@@ -10,7 +10,7 @@
         name: "Emily",
       },
       2: {
-        id: 1,
+        id: 2,
         email: "test2@aA.io",
         name: "Amy",
       },
@@ -19,7 +19,7 @@
     boards: {
       1: {
         id: 2,
-        title: "sprint-10-18",
+        title: "live-sprint-10-18",
         author_id: 1 
       },
       2: {
@@ -44,7 +44,9 @@
            title: "set up Heroku",
            description: "starting a new app, need to set up Heroku backend by 10/15",
            list_id: 1,
-           author_id: 1
+           author_id: 1,
+           commentsIds: [1],
+           sharedCoworkerIds: [2]
         }
     },
 
@@ -61,13 +63,13 @@
            id: 1, 
            body: "finished early on 10/13",
            author_id: 2,
-           parent_card_id: 1,
+           card_id: 1,
         }
     },
 
     ui: {
       loading: true/false,
-      modal: true/false
+       modal: true/false
     },
 
     errors: {
