@@ -25,7 +25,7 @@
       2: {
         id: 1,
         title "done-sprint-10-1",
-        author_id: 1
+        author_id: 1,
       }
     },
 
@@ -47,14 +47,6 @@
            author_id: 1,
            commentsIds: [1],
            sharedCoworkerIds: [2]
-        }
-    },
-
-    shares: {
-        1: {
-           id: 1, 
-           card_id: 1,
-           co_worker_id: 2
         }
     },
 
