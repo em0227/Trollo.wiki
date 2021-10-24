@@ -10,29 +10,34 @@
 note: below features are logged-in users only
 
 ### 3. Boards & Navigation Bar (1 days)
+- User by default have 1 private workspace (could add more workspace and change settings in future bonus)
 - Users can create (can choose different color/theme/title), update and delete boards
 - Users can create cards in a board
-- Users can access boards/starred cards/notification/user setting in the navigation bar
+- Users can access boards/notification/user setting in the navigation bar (could add starred boards & search function in the future)
 
 ### 4. List & Cards (Trolls) (2 day)
-- Users can create cards with different Trolls shape and color (can customized to have different meaning, such as priority, etc) and update or delete them
-- Users can create and delete lists
-- Users can drag and drop Troll cards between the lists
+- Users can create cards, and update or delete them
+- Users can create and delete lists (List are shape like Trolls, and when cards are added, cards will stack in the Troll's hair and its hair will grow longer as more cards added in)
+- Users can drag and drop cards between the lists (Users related to the card get notification when the card is moved)
 - Users can upload attachment on cards
+- Users can edit descriptions/tasks in the card, and do basic styling like strikethrough, etc.
+- Card can be marked as 'Done' (Users related to the card get notification when the card is mark 'done')
 
-### 5. Sharing Boards (1.5 days)
-- Users can share and invite team to edit the cards/lists
+### 5. Sharing Boards and Inviting Teamwork (1.5 days)
+- Users can share and invite team members to edit and create cards/lists (but not delete)
 
 ### 6. Comments and Due Dates (1.5 day)
 - Users can leave comments on a card, new unseen comments will show up as notifications in the navigation bar
-- Users can add due date and reminder of a card
+- Users can add due date and reminder (1 day before due day) of a card
+- Cards that are overdue will be marked 'OVERDUE' in red
 
 ### 7. Production README (0.5 day)
 
 ## Bonus
 
-### 1. Tags
+### 1. Tags & Labels
 - Users can add tags to the cards
+- Users can sort/filter the cards by tags
 
 ### 2. Stars
 - Shared users can starred a card/list, and can access the starred ones through the navigation bar
