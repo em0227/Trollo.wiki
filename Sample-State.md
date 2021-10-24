@@ -34,7 +34,8 @@
            id: 1, 
            title: "to-do",
            board_id: 2,
-           author_id: 1
+           author_id: 1,
+           createdAt: "2021-10-10T15:13:50.170Z"
         }
     },
 
@@ -45,6 +46,7 @@
            description: "starting a new app, need to set up Heroku backend by 10/15",
            list_id: 1,
            author_id: 1,
+           createdAt: "2021-10-11T15:13:50.170Z",
            commentsIds: [1],
            sharedCoworkerIds: [2]
         }
@@ -55,7 +57,8 @@
            id: 1, 
            body: "finished early on 10/13",
            author_id: 2,
-           card_id: 1,
+           parentCard_id: 1,
+           createdAt: "2021-10-13T15:13:50.170Z"
         }
     },
 
