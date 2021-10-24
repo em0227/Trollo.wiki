@@ -24,7 +24,7 @@ note: below features are logged-in users only
 - Card can be marked as 'Done' (Users related to the card get notification when the card is mark 'done')
 
 ### 5. Sharing Boards and Inviting Teamwork (1.5 days)
-- Users can share and invite team members to edit and create cards/lists (but not delete)
+- Users can share and invite team members to edit and create cards/lists (but invited members can not delete the board, and users who are not the creator of cards/lists can not delete the cards/lists either.)
 
 ### 6. Comments and Due Dates (1.5 day)
 - Users can leave comments on a card, new unseen comments will show up as notifications in the navigation bar
