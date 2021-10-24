@@ -47,6 +47,7 @@
            list_id: 1,
            author_id: 1,
            createdAt: "2021-10-11T15:13:50.170Z",
+           done: true,
            commentsIds: [1],
            sharedCoworkerIds: [2]
         }
