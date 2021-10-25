@@ -18,40 +18,51 @@ note: below features are logged-in users only
 ### 4. List & Cards (Trolls) (2 day)
 - Users can create cards, and update or delete them
 - Users can create and delete lists (List are shape like Trolls, and when cards are added, cards will stack in the Troll's hair and its hair will grow longer as more cards added in)
-- Users can drag and drop cards between the lists (Users related to the card get notification when the card is moved)
+- Users can drag and drop cards between the lists 
 - Users can upload attachment on cards
 - Users can edit descriptions/tasks in the card, and do basic styling like strikethrough, etc.
-- Card can be marked as 'Done' (Users related to the card get notification when the card is mark 'done')
+- Card can be marked as 'Done' 
 
 ### 5. Sharing Boards and Inviting Teamwork (1.5 days)
 - Users can share and invite team members to edit and create cards/lists (but invited members can not delete the board, and users who are not the creator of cards/lists can not delete the cards/lists either.)
 
 ### 6. Comments and Due Dates (1.5 day)
-- Users can leave comments on a card, new unseen comments will show up as notifications in the navigation bar
-- Users can add due date and reminder (1 day before due day) of a card
+- Users can leave comments on a card
+- Users can add due date
 - Cards that are overdue will be marked 'OVERDUE' in red
 
 ### 7. Production README (0.5 day)
 
 ## Bonus
 
-### 1. Tags & Labels
+### 1. Notification & Reminder
+- Users can receive notifications and reminder when:
+   - Users related to a card get notification when the card is moved
+   - Users related to a card get notification when the card is mark 'done' (and a happy Troll gif)
+   - new unseen comments will show up as notifications in the navigation bar
+   - reminder when it's 1 day before the due day of a card
+   - Users related to a will receive OVERDUE notification (and a sad Troll gif)
+
+### 2. Tags & Labels
 - Users can add tags to the cards
 - Users can sort/filter the cards by tags
 
-### 2. Stars
+### 3. Stars
 - Shared users can starred a card/list, and can access the starred ones through the navigation bar
 
-### 3. Search
+### 4. Search
 - Users can search for cards with keywords/tags
 
-### 4. Eng/Chi version
+### 5. Eng/Chi version
 - Users can switch between two languages of Trolls
 
-### 5. Auto welcome email and password reset email
+### 6. Mention
+- Users can mention another user (and that user will get notification) in a card/comment
+
+### 7. Auto welcome email and password reset email
 - With ActiveMailer
 
-### 6. Data Analytic DashBoard (on finish rate, etc.)
+### 8. Data Analytic DashBoard (on finish rate, etc.)
 - Users can see analytics on
 1. how many cards is set as to-do
 2. how many cards is set as finished
@@ -60,5 +71,5 @@ note: below features are logged-in users only
 5. the average time to finish a card (maybe based on different tags/priorities)
 6. how many cards missed due-date among all finished ones
 
-### 7. Oauth
+### 9. Oauth
 - Users can choose to log-in with their Google (or other) accounts
