@@ -64,10 +64,12 @@ note: below features are logged-in users only
 ### 6. Mention
 - Users can mention another user (and that user will get notification) in a card/comment
 
-### 7. Auto welcome email and password reset email
+### 7. Refactor Notification using WebSocket to achieve real-time notifications
+
+### 8. Auto welcome email and password reset email
 - With ActiveMailer
 
-### 8. Data Analytic DashBoard (on finish rate, etc.)
+### 9. Data Analytic DashBoard (on finish rate, etc.)
 - Users can see analytics on
 1. how many cards is set as to-do
 2. how many cards is set as finished
@@ -76,5 +78,5 @@ note: below features are logged-in users only
 5. the average time to finish a card (maybe based on different tags/priorities)
 6. how many cards missed due-date among all finished ones
 
-### 9. Oauth
+### 10. Oauth
 - Users can choose to log-in with their Google (or other) accounts
