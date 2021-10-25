@@ -96,6 +96,7 @@
 |-------------|-----------|--------------------------------|
 | `id `         | integer   | not null, primary key          |
 | `content`     | text      | not null                       |
+| `read`        | boolean   | not null, default false        |
 | `receiver_id` | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
