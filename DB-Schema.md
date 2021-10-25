@@ -62,11 +62,11 @@
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| card_id      | integer   | not null, indexed, foreign key, unique |
-| co_worker_id | integer   | not null, indexed, foreign key |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
+| `id    `       | integer   | not null, primary key          |
+| `card_id `     | integer   | not null, indexed, foreign key, unique |
+| `co_worker_id` | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at `  | datetime  | not null                       |
 
 - `card id` reference cards
 - `co_worker_id` reference users
