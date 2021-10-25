@@ -42,6 +42,11 @@ note: below features are logged-in users only
    - new unseen comments will show up as notifications in the navigation bar
    - reminder when it's 1 day before the due day of a card
    - Users related to a will receive OVERDUE notification (and a sad Troll gif)
+- Notifications icon will be at the nav bar, displaying a number indicating how many unread(unclicked) notifications
+- When click on the icon, will show a drop-down of notifications (up to 5 notifications, and 1 block saying 'See More')
+- When click on a notification, users will be redirect to the particular card/comment
+- After user clicks on the card, the notification icon number will decrease
+- When click on the 'See More' option in the drop-down, will redirect to the notification index page showing all notifications. Unread ones will be highlighted, index page will only display the notifications in 7 days, any notifications older than 7 days will be removed from page and deleted in DB.
 
 ### 2. Tags & Labels
 - Users can add tags to the cards
