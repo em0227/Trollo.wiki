@@ -43,10 +43,13 @@ Note: Don't need route for `GET /api/cards` as that information will be part of 
 - `PATCH /api/comments/:id` - edits a particular comment's content
 - `DELETE /api/comments/:id` - deletes a comment
 
-## shares
+## board_shares
 - `GET /api/boards/:board_id/shares` - show all the members of the shared board
 - `POST /api/boards/:board_id/shares` - add new member to the shared board
 - `DELETE /api/boards/:id/shares/:user_id` -remove a member from the shared board
+
+
+## card_shares
 - `GET /api/cards/:card_id/shares` - show all the members of the shared card
 - `POST /api/cards/:card_id/shares` - add new member to the shared card
 - `DELETE /api/cards/:card_id/shares/:user_id` -remove a member from the shared board
