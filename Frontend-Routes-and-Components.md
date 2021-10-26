@@ -22,12 +22,13 @@ Note: signup and login can share the same session form
 
 - `/boards/:boardTitle
   - `BoardHeader`
-  - `Lists`
-    -`Cards`
+  - `ListsIndex`
+    -`CardsIndex`
 
-- `/cards/:cardTitle (modal view)
-
-- 
+- `/cards/:cardTitle` (modal view)
+  - `CardIndexItem`
+    - `CommentIndex`
+  - `ToolBar`
 
 
 ## Modals
