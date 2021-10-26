@@ -20,10 +20,16 @@ Note: signup and login can share the same session form
     - `UserInfo`
   - `BoardsIndex`
 
+
+- `users/:userId/records
+  - `Boards`
+  - `Cards`
+  - `Activity` (maybe)
+
 - `/boards/:boardTitle`
   - `BoardHeader`
   - `ListsIndex`
-    -`CardsIndex`
+    - `CardsIndex`
 
 - `/cards/:cardTitle` (modal view)
   - `CardIndexItem`
