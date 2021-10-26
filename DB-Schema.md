@@ -57,8 +57,21 @@
 - `list_id` reference lists
 - index on `author_id` & `title` & `list_id`
 
+## board_shares
 
-## shares
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id    `       | integer   | not null, primary key          |
+| `board_id `     | integer   | not null, foreign key |
+| `co_worker_id` | integer   | not null, indexed, foreign key, unique |
+| `created_at`   | datetime  | not null                       |
+| `updated_at `  | datetime  | not null                       |
+
+- `board_id` reference boards
+- `co_worker_id` reference users
+- index on `co_worker_id`, `unique: true`
+
+## card_shares
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -68,7 +81,7 @@
 | `created_at`   | datetime  | not null                       |
 | `updated_at `  | datetime  | not null                       |
 
-- `card id` reference cards
+- `card_id` reference cards
 - `co_worker_id` reference users
 - index on `[:card_id, :co_worker_id], unique: true`
 - index on `co_worker_id`, `unique: true`
