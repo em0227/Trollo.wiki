@@ -14,13 +14,13 @@ The following routes will be defined in the App Component, and will render the c
 Note: signup and login can share the same session form
 
 ## If logged in:
-- `/users/:userId/boards
+- `/users/:userId/boards`
   - `Header`
     - `NavLinks`
     - `UserInfo`
   - `BoardsIndex`
 
-- `/boards/:boardTitle
+- `/boards/:boardTitle`
   - `BoardHeader`
   - `ListsIndex`
     -`CardsIndex`
