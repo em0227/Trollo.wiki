@@ -38,7 +38,7 @@ Note: Don't need route for `GET /api/cards` as that information will be part of 
 
 
 ## comments
-- `GET /api/cards/:card_id/comments - returns all the comments of a particular card, no need for all comments
+- `GET /api/cards/:card_id/comments` - returns all the comments of a particular card, no need for all comments
 - `POST /api/cards/:card_id/comments` - creates a new comment and return info about the comment and the parent card 
 - `PATCH /api/comments/:id` - edits a particular comment's content
 - `DELETE /api/comments/:id` - deletes a comment
