@@ -11,6 +11,8 @@ The following routes will be defined in the App Component, and will render the c
   - `SplashContent`
 - `/login`
   - `LoginForm`
+- `/signup`
+  - `signupForm`
 
 Note: signup and login can share the same session form
 
@@ -31,7 +33,6 @@ Note: signup and login can share the same session form
   - `BoardHeader`
   - `ListsIndex`
     - `CardsIndex`
-
 
 
 ## Modals
