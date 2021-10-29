@@ -15,13 +15,15 @@ note: below features are logged-in users only
 - Users can create cards in a board
 - Users can access boards/notification/user setting in the navigation bar (could add starred boards & search function in the future)
 
-### 4. List & Cards (Trolls) (2 day)
+### 4. List & Cards Part1 (Trolls) (2 day)
 - Users can create cards, and update or delete them
 - Users can create and delete lists (List are shape like Trolls, and when cards are added, cards will stack in the Troll's hair and its hair will grow longer as more cards added in)
+- Users can edit descriptions/tasks in the card, and do basic styling like strikethrough, etc. Using quill.js for this.
+- Card can be marked as 'Done' 
+
+### 4.5 List & Cards Part2 (1 day) 
 - Users can drag and drop cards between the lists 
 - Users can upload attachment on cards
-- Users can edit descriptions/tasks in the card, and do basic styling like strikethrough, etc.
-- Card can be marked as 'Done' 
 
 ### 5. Sharing Boards and Inviting Teamwork (1.5 days)
 - Users can share and invite team members to edit and create cards/lists (but invited members can not delete the board, and users who are not the creator of cards/lists can not delete the cards/lists either.)
