@@ -29,7 +29,7 @@
 Note: Don't need route for `GET /api/lists` or `GET /api/lists/:id` as that information will be part of the `GET /api/boards/:id` request
 
 ## cards
-- `GET /api/cards/:id - returns the detailed info of a card in a modal view
+- `GET /api/cards/:id` - returns the detailed info of a card in a modal view
 - `POST /api/cards` - creates a new card with just its title from a list (not sure about this route, should it be nested under board and list?)
 - `PATCH /api/cards/:id` - edits a particular card's content
 - `DELETE /api/cards/:id` - deletes a card
