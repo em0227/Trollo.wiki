@@ -20,12 +20,14 @@
       1: {
         id: 2,
         title: "live-sprint-10-18",
-        author_id: 1 
+        author_id: 1,
+        sharedCoworkerIds: [2]
       },
       2: {
         id: 1,
         title "done-sprint-10-1",
         author_id: 1,
+        sharedCoworkerIds: [2]
       }
     },
 
