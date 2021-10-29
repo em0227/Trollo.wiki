@@ -2,6 +2,7 @@
 - `Root`
    - `App`
       - [ `Main Component` ]
+      - `Footer`
 
 The following routes will be defined in the App Component, and will render the components as the [Main Component] above. 
 
@@ -31,11 +32,7 @@ Note: signup and login can share the same session form
   - `ListsIndex`
     - `CardsIndex`
 
-- `/cards/:cardTitle` (modal view)
-  - `CardIndexItem`
-    - `CommentIndex`
-  - `ToolBar`
 
 
 ## Modals
-- card info page (can view and edit)
+- card info page (can view and edit (with a toolbar on left), will show all the comments related to the card)
