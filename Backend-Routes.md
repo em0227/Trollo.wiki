@@ -15,7 +15,7 @@
 - `DELETE api/session` - log out
 
 ## boards
-- `GET /api/boards/:id` - returns the information for a single board's page, which contains all its lists.
+- `GET /api/boards/:id` - returns the information for a single board's page, which contains all its lists, cards, members.
 - `POST /api/boards` - creates a new board, return to the new board's show page
 - `PATCH /api/boars/:id` - edits a particular board, return to the new board's show page
 - `DELETE /api/boards/:id` - deletes a board on the user's show page ( `/api/users/:id` )
@@ -38,7 +38,6 @@ Note: Don't need route for `GET /api/cards` as that information will be part of 
 
 
 ## comments
-- `GET /api/cards/:card_id/comments` - returns all the comments of a particular card, no need for all comments
 - `POST /api/cards/:card_id/comments` - creates a new comment and return info about the comment and the parent card 
 - `PATCH /api/comments/:id` - edits a particular comment's content
 - `DELETE /api/comments/:id` - deletes a comment
