@@ -24,7 +24,7 @@ Note: signup and login can share the same session form
   - `BoardsIndex`
 
 
-- `users/:userId/records
+- `users/:userId/records`
   - `Boards`
   - `Cards`
   - `Activity` (maybe)
