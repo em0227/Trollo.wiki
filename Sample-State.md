@@ -16,20 +16,22 @@
       },
     },
 
-    boards: {
-      1: {
+    boards: [
+      {
         id: 2,
         title: "live-sprint-10-18",
         author_id: 1,
+        bg_color: 'orange',
         sharedCoworkerIds: [2]
       },
-      2: {
+      {
         id: 1,
         title "done-sprint-10-1",
         author_id: 1,
+        bg_color: 'yellow',
         sharedCoworkerIds: [2]
       }
-    },
+    ],
 
     lists: {
         1: {
