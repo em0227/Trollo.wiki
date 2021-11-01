@@ -12,7 +12,6 @@ note: below features are logged-in users only
 ### 3. Boards & Navigation Bar (1 days)
 - User by default have 1 private workspace (could add more workspace and change settings in future bonus)
 - Users can create (can choose different color/theme/title), update and delete boards
-- Users can create cards in a board
 - Users can access boards/notification/user setting in the navigation bar (could add starred boards & search function in the future)
 
 ### 4. List & Cards Part1 (Trolls) (2 day)
