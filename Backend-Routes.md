@@ -15,6 +15,7 @@
 - `DELETE api/session` - log out
 
 ## boards
+- `GET /api/user/:user_id/boards` - returns all the boards of a user.
 - `GET /api/boards/:id` - returns the information for a single board's page, which contains all its lists, cards, members.
 - `POST /api/boards` - creates a new board, return to the new board's show page
 - `PATCH /api/boars/:id` - edits a particular board, return to the new board's show page
